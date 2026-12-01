@@ -1,0 +1,25 @@
+{
+  "grupo": 9,
+  "slug": "votou",
+  "nombre": "VotoU",
+  "dominio": "Votaciones estudiantiles",
+  "lema": "Un voto por persona, y nadie sabe por quién votó.",
+  "color": "#264653",
+  "recurso": {
+    "plural": "Planchas",
+    "singular": "Plancha",
+    "nombre": "Plancha",
+    "detalle": "Candidatura",
+    "categoria": "Cargo",
+    "cantidad": "Votos"
+  },
+  "accion": {
+    "boton": "Votar",
+    "plural": "Votantes registrados",
+    "persona": "Código estudiantil",
+    "modo": "sumar_uno",
+    "unico": true,
+    "anonimo": true,
+    "monto": null
+  }
+}
